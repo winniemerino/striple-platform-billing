@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "rs6DPjCYt4g=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Winnie Merino\\Downloads\\eb12206u201621873\\Stripe.Payments.Platform.U201621873\\Stripe.Payments.Platform.U201621873.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1017",
+      "level": "Error",
+      "message": "Invalid package id : `Entity FrameworkCore.CreatedUpdatedDate`.",
+      "projectPath": "C:\\Users\\Winnie Merino\\Downloads\\eb12206u201621873\\Stripe.Payments.Platform.U201621873\\Stripe.Payments.Platform.U201621873.csproj",
+      "filePath": "C:\\Users\\Winnie Merino\\Downloads\\eb12206u201621873\\Stripe.Payments.Platform.U201621873\\Stripe.Payments.Platform.U201621873.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
